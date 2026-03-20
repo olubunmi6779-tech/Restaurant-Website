@@ -6,3 +6,10 @@
     text-decoration: underline;
 
 }
+
+footer{
+    background-color: black;
+}
+footer p{
+    color: yellow;
+}
